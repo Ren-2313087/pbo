@@ -10,5 +10,5 @@ class Karyawan {
     }
 }
 
-const karyawan1 = new Karyawan("CHama","player evos",12000000);
+const karyawan1 = new Karyawan("ren","ceo",12000000);
 console.log(karyawan1.getInformation());

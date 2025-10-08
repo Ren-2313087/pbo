@@ -23,6 +23,6 @@ class Professor extends Person {
         console.log(grade);
     }
 }
-const yayaya = new Professor('yayaya', 'fisch');
-yayaya.introduceSelf();
-yayaya.grade('my paper');
+const ren = new Professor('ren', 'matematika');
+ren.introduceSelf();
+ren.grade('my paper');

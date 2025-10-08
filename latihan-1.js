@@ -19,8 +19,8 @@ class FruitBasket {
 }
 
 const basket = new FruitBasket();
-basket.addItem("Kiwi");
-basket.addItem("Anggur");
+basket.addItem("Pisang");
+basket.addItem("Mangga");
 basket.addItem("Jambu");
 basket.getInformation();
 basket.removeLastItem();

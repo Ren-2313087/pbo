@@ -26,7 +26,7 @@ class Enemys {
   }
 }
 
-const enemy1 = new Enemys("Arlott");
+const enemy1 = new Enemys("kucing");
 enemy1.attack();
 enemy1.walk();
 enemy1.dash();
